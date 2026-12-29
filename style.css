@@ -15,3 +15,5 @@
 .newsletter{background:#e9e2c7}.product-image.green{background:#e1e8d8}
 .ingredient-line{font-size:9px;line-height:1.6;color:#607451;margin:4px 0 0}
 @media(max-width:700px){.logo{font-size:26px}.hero{background:#e8eadb}}
+
+.logo:after{content:"Herbs";display:block;font-family:"Playfair Display",serif;font-size:11px;font-style:normal;letter-spacing:3px;text-align:center;line-height:1;margin-top:-2px;color:#b18a16;text-shadow:none}.footer-logo:after{color:#e6c64a}
