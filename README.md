@@ -1,11 +1,31 @@
-# ZYRATI Website
+# ZYRATI Herbs — Brand Storefront
 
-Responsive static landing page for ZYRATI.
+A responsive herbal hair-care storefront for ZYRATI Herbs, styled with the brand's deep botanical green and warm gold palette.
 
-## Deploy with GitHub Pages
-Open Settings → Pages, choose Deploy from a branch, select `main` and `/ (root)`.
+## Current storefront features
+- Responsive desktop and mobile navigation
+- Hero, product collection, brand story, ingredient section and herbal journal
+- ZYRATI Herbs Herbal Hair Oil product information based on the supplied 50 ml sample label
+- Product quick view, ingredient and usage details, FAQ
+- Search overlay and category filtering
+- Browser-persisted shopping bag (localStorage)
 
-## Customise
-Update the brand copy, service descriptions and contact email in `index.html`; edit responsive styling in `style.css`.
+## Product data accuracy
+The supplied label identifies a **50 ml sample marked “NOT FOR SALE”**. It lists rosemary, peppermint, coconut oil, amla, hibiscus and bhringraj. The page therefore does not invent a retail price or claim the sample is purchasable. Confirm retail SKU, final product images, pack size and selling price before accepting orders.
 
-This is an initial concept. Replace placeholder positioning, services and contact details with verified ZYRATI business information before launch.
+## Before taking live orders
+This repository currently contains a front-end storefront only. A production commerce launch still needs:
+- Confirmed retail product catalogue, prices, stock and product photographs
+- Verified business contact details and shipping/returns policy
+- Secure server-side order handling and database
+- Payment gateway account and server-side integration (never put secret keys in browser code)
+- Order notifications and admin order management
+- Email/newsletter service integration
+
+## Publish with GitHub Pages
+In GitHub, open **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, then save. Wait for the Pages deployment to complete before sharing the live URL.
+
+## Files
+- `index.html` — storefront
+- `style.css` — responsive brand styling
+- `script.js` — navigation, quick view, search and local shopping bag
